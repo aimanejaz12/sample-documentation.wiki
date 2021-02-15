@@ -6,4 +6,3 @@ here is my documentation
 --- | --- | ---
 | name | desc | age |
 
-![its a roblox](https://github.com/aimanejaz12/sample-documentation/blob/main/Spotify.exe)
